@@ -1,7 +1,10 @@
 {
   "name": "job-portal-frontend",
   "version": "0.1.0",
-  "private": true,
+   "private": true,
+  "engines": {
+    "node": "18.x"
+  },
   "dependencies": {
     "@material-tailwind/react": "^2.1.10",
     "@mercadopago/sdk-react": "^1.0.6",
